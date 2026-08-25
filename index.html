@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi Chivis 💗</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:#633b4a;
+ background:linear-gradient(135deg,#fff7f2,#ffe8ef,#fff3b8,#e5f5df);
+ overflow-x:hidden;
+}
+body:before{
+ content:"🌸 🌷 💗 🌷 💗 🌸";
+ position:fixed;
+ top:8px;left:0;width:100%;
+ text-align:center;font-size:24px;
+ letter-spacing:4px;opacity:.7;
+ pointer-events:none;z-index:99;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:70px 18px 30px;
+}
+.card{
+ width:900px;max-width:100%;
+ background:rgba(255,255,255,.82);
+ border:4px solid white;
+ border-radius:35px;
+ padding:45px 22px;
+ box-shadow:0 15px 45px #c9799138;
+}
+h1{
+ margin:12px 0;
+ color:#df587d;
+ font-family:cursive;
+ font-size:clamp(45px,10vw,85px);
+}
+h2{
+ color:#d94f70;
+ font-family:cursive;
+ font-size:38px;
+ text-align:center;
+}
+.subtitle{font-size:22px}
+.badge{
+ display:inline-block;
+ background:#fff0a5;
+ padding:12px 22px;
+ border-radius:30px;
+ font-weight:bold;
+}
+.heart{
+ display:inline-block;
+ font-size:55px;
+ animation:beat 1.2s infinite;
+}
+@keyframes beat{50%{transform:scale(1.2)}}
+
+.section{
+ width:92%;max-width:1000px;
+ margin:0 auto 70px;
+}
+.letter{
+ background:#fffdf8;
+ border:3px solid #f2b5c4;
+ border-radius:28px;
+ padding:30px clamp(20px,6vw,60px);
+ line-height:1.85;
+ box-shadow:0 12px 30px #a95d751f;
+ position:relative;
+}
+.letter:before{content:"🌷";position:absolute;left:12px;top:8px;font-size:30px}
+.letter:after{content:"🌸";position:absolute;right:12px;bottom:8px;font-size:30px}
+.signature{
+ text-align:right;
+ color:#df587d;
+ font-family:cursive;
+ font-size:25px;
+}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:20px;
+}
+.pic{
+ background:white;
+ padding:12px;
+ border-radius:25px;
+ box-shadow:0 10px 25px #9d5b701c;
+ text-align:center;
+}
+.pic .art{
+ height:170px;
+ border-radius:18px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:75px;
+ background:linear-gradient(135deg,#ffd9e4,#fff0a5);
+}
+.pic:nth-child(2) .art{background:linear-gradient(135deg,#dff3d9,#ffe5ee)}
+.pic:nth-child(3) .art{background:linear-gradient(135deg,#fff0a5,#ffd4df)}
+.pic:nth-child(4) .art{background:linear-gradient(135deg,#e1f5d9,#ffdce7)}
+.pic p{font-weight:bold;margin:10px 0 3px}
+
+.music{
+ background:linear-gradient(135deg,#ffdbe5,#fff0a5,#def2d9);
+ padding:30px 20px;
+ border-radius:30px;
+ text-align:center;
+ box-shadow:0 10px 25px #9d5b701c;
+}
+.music button,.openBtn{
+ border:0;
+ border-radius:30px;
+ padding:14px 25px;
+ background:#df587d;
+ color:white;
+ font-weight:bold;
+ font-size:16px;
+ cursor:pointer;
+ box-shadow:0 7px 15px #d94f7040;
+}
+.music button:hover,.openBtn:hover{transform:scale(1.04)}
+audio{width:100%;max-width:600px;margin-top:18px}
+
+.surpriseBox{
+ background:white;
+ border:3px solid #f1b2c2;
+ border-radius:30px;
+ padding:35px 22px;
+ text-align:center;
+ box-shadow:0 12px 30px #9d5b7020;
+}
+.envelope{
+ font-size:90px;
+ animation:float 2s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(-10px) rotate(3deg)}}
+
+.hidden{display:none}
+.surpriseLetter{
+ margin-top:25px;
+ text-align:left;
+ background:#fff5fa;
+ border:2px dashed #e77d9a;
+ border-radius:22px;
+ padding:25px;
+ line-height:1.8;
+}
+.floating{
+ position:fixed;
+ pointer-events:none;
+ animation:rise 4s linear forwards;
+ z-index:100;
+}
+@keyframes rise{
+ from{transform:translateY(0) scale(.7);opacity:1}
+ to{transform:translateY(-100vh) scale(1.4);opacity:0}
+}
+footer{
+ background:#ffd8e3;
+ padding:25px;
+ text-align:center;
+ font-weight:bold;
+}
+.small{opacity:.75}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+ <div class="card">
+  <div class="heart">❤️</div>
+  <p style="color:#df587d;font-weight:bold;letter-spacing:2px">PARA ALGUIEN MUY ESPECIAL</p>
+  <h1>Mi Chivis 🌸</h1>
+  <p class="subtitle">Silvia, mi amor 💗</p>
+  <div class="badge">✨ 4 meses de novios ✨</div>
+  <p style="margin-top:30px">Baja para descubrir tu sorpresa ↓</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2>💌 Una cartita para ti</h2>
+
+ <div class="letter">
+  <p>Hola mi amor, yo sé que no soy el novio perfecto ni nada de eso y sé que cometo errores que te hacen enojar mucho y eso me hace sentir muy triste porque quiero amarte con todo el corazón y hacerte saber que siempre estaré a tu lado.</p>
+
+  <p>Quiero respetarte siempre y también hacer muchas cosas contigo. Cada que estoy junto a ti soy yo mismo y me siento cómodo así contigo porque me aceptas tal y como soy aunque sea un tonto y lo siento de verdad.</p>
+
+  <p>Solo trato de ser un buen novio que te haga sentir amada, valiosa, linda y deslumbrante siempre. Quiero que te enorgullezcas de mí así como yo lo estoy de ti.</p>
+
+  <p>No me gusta dejar nuestros problemas sin resolver porque me preocupa haberte hecho daño o hacerte sentir mal y eso me pone muy mal. Te amo y te amaré tal y como eres. Me enamoré profundamente de ti, de todas tus cualidades y de todas esas cosas que te describen, sin importar qué.</p>
+
+  <p>Lamento si te hice sentir muy mal o te falté al respeto. Solo quiero saber si podrás disculparme por todo. Te prometo que voy a esforzarme para ser mejor contigo y cuidar mucho lo nuestro.</p>
+
+  <p><b>Te amo, Silvia. ❤️</b></p>
+
+  <div class="signature">Att: Un bobo John 💗</div>
+ </div>
+</section>
+
+<section class="section">
+
+  <div class="pic">
+   <div class="art">💗</div>
+   <p>Te amo demasiado </p>
+  </div>
+ </div>
+</section>
+
+
+
+<section class="section">
+ <h2>💖 Tengo una sorpresa para ti 💖</h2>
+
+ <div class="surpriseBox">
+  <div class="envelope">💌</div>
+  <h3>Una carta secreta para mi Chivis</h3>
+  <p>Haz clic para abrirla 🌸</p>
+
+  <button class="openBtn" onclick="openLetter()">💗 Abrir sorpresa 💗</button>
+
+  <div id="surprise" class="surpriseLetter hidden">
+   <div style="text-align:center;font-size:35px"></div>
+
+   <p><b>Mi Chivis:</b></p>
+
+   <p>Gracias por estos 4 meses juntos. Espero que esta pequeña página te recuerde lo mucho que significas para mí.</p>
+
+   <p>Quiero seguir compartiendo momentos contigo, aprender de mis errores, respetarte y cuidar mucho lo que tenemos.</p>
+
+   <p>Gracias por aceptarme como soy y por todos los momentos bonitos que hemos vivido.</p>
+
+   <p style="text-align:center;color:#df587d;font-family:cursive;font-size:27px">
+    Te amo muchísimo, Chivis. ❤️
+   </p>
+
+</section>
+
+<footer>
+ Hecho con amor por un bobo John 💗<br>
+ 🌷 Felices 4 meses, Silvia 🌷
+</footer>
+
+<script>
+function openLetter(){
+ const letter=document.getElementById("surprise");
+ letter.classList.toggle("hidden");
+
+ if(!letter.classList.contains("hidden")){
+   letter.scrollIntoView({behavior:"smooth",block:"center"});
+   hearts();
+ }
+}
+
+function hearts(){
+ for(let i=0;i<18;i++){
+   const h=document.createElement("div");
+   h.className="floating";
+   h.textContent=["❤️","💗","💕","🌸","🌷"][Math.floor(Math.random()*5)];
+   h.style.left=Math.random()*100+"vw";
+   h.style.bottom="-30px";
+   h.style.fontSize=(20+Math.random()*25)+"px";
+   h.style.animationDuration=(3+Math.random()*2)+"s";
+   document.body.appendChild(h);
+   setTimeout(()=>h.remove(),5000);
+ }
+}
+</script>
+
+</body>
+</html>
+
